@@ -32,28 +32,28 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Bank of Algeria — 18 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Bank of Algeria — 18 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | DZD | reference | 37.3141 |
-| CAD | DZD | reference | 96.2591 |
-| CHF | DZD | reference | 164.1206 |
-| CNY | DZD | reference | 20.5959 |
-| DKK | DZD | reference | 20.1173 |
-| EUR | DZD | reference | 150.3564 |
-| GBP | DZD | reference | 179.9015 |
-| JPY | DZD | reference | 0.859861 |
-| KWD | DZD | reference | 443.5958 |
-| LYD | DZD | reference | 21.1726 |
-| MAD | DZD | reference | 13.6899 |
-| MRU | DZD | reference | 3.3706 |
-| NOK | DZD | reference | 14.1295 |
-| SAR | DZD | reference | 36.5318 |
-| SEK | DZD | reference | 13.4584 |
-| TND | DZD | reference | 45.2449 |
-| USD | DZD | reference | 137.0489 |
-| XDR | DZD | reference | 183.8752 |
+| AED | DZD | reference | 37.3276 |
+| CAD | DZD | reference | 96.2893 |
+| CHF | DZD | reference | 164.0501 |
+| CNY | DZD | reference | 20.6032 |
+| DKK | DZD | reference | 20.1106 |
+| EUR | DZD | reference | 150.3129 |
+| GBP | DZD | reference | 180.0114 |
+| JPY | DZD | reference | 0.859352 |
+| KWD | DZD | reference | 443.7505 |
+| LYD | DZD | reference | 21.1799 |
+| MAD | DZD | reference | 13.6947 |
+| MRU | DZD | reference | 3.3784 |
+| NOK | DZD | reference | 14.1011 |
+| SAR | DZD | reference | 36.5445 |
+| SEK | DZD | reference | 13.431 |
+| TND | DZD | reference | 45.2308 |
+| USD | DZD | reference | 137.0967 |
+| XDR | DZD | reference | 183.9393 |
 
 </details>
 
